@@ -1,0 +1,111 @@
+/* ตั้งค่าพื้นฐาน */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff5f8;
+    color: #59434d;
+    line-height: 1.8;
+}
+
+/* ส่วนหัวเว็บไซต์ */
+header {
+    background: linear-gradient(135deg, #f7a8c4, #d98bbd);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* เนื้อหาหลัก */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* หัวข้อ */
+h2 {
+    color: #d46b9b;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* เกี่ยวกับแผนก */
+.about {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(220, 130, 170, 0.15);
+}
+
+/* หลักสูตร */
+.courses {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(220, 130, 170, 0.15);
+}
+
+.courses ul {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.courses li {
+    background-color: #ffe3ee;
+    color: #b94f80;
+    padding: 25px 35px;
+    border-radius: 12px;
+    text-align: center;
+    min-width: 200px;
+    transition: 0.3s;
+}
+
+.courses li:hover {
+    background-color: #f7b4ce;
+    color: white;
+    transform: translateY(-5px);
+}
+
+/* ส่วนท้ายเว็บไซต์ */
+footer {
+    background-color: #59405c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* รองรับโทรศัพท์ */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    .courses ul {
+        flex-direction: column;
+    }
+
+    .courses li {
+        width: 100%;
+    }
+}
