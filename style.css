@@ -1,111 +1,149 @@
-/* ตั้งค่าพื้นฐาน */
+/* นำเข้าฟอนต์ภาษาไทยสวยๆ จาก Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap');
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: 'Prompt', sans-serif;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #fff5f8;
-    color: #59434d;
-    line-height: 1.8;
+    background-color: #ffffff;
+    color: #1e293b;
+    line-height: 1.6;
 }
 
-/* ส่วนหัวเว็บไซต์ */
+/* ส่วนหัว (Header) ไล่เฉดสีน้ำเงิน-ฟ้า-เขียวมิ้นต์ */
 header {
-    background: linear-gradient(135deg, #f7a8c4, #d98bbd);
-    color: white;
+    background: linear-gradient(135deg, #0f4c81 0%, #0284c7 50%, #10b981 100%);
+    color: #ffffff;
     text-align: center;
-    padding: 50px 20px;
+    padding: 80px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* ลูกเล่นวงกลมจางๆ มุมบนขวาและล่างซ้าย */
+header::before,
+header::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.18);
+    pointer-events: none;
+}
+
+header::before {
+    width: 140px;
+    height: 140px;
+    top: -50px;
+    right: -30px;
+}
+
+header::after {
+    width: 180px;
+    height: 180px;
+    bottom: -80px;
+    left: -50px;
 }
 
 header h1 {
-    font-size: 32px;
-    margin-bottom: 10px;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
 }
 
 header p {
-    font-size: 16px;
+    font-size: 1rem;
+    font-weight: 300;
+    opacity: 0.92;
 }
 
-/* เนื้อหาหลัก */
+/* ส่วนเนื้อหาหลัก */
 main {
-    max-width: 1000px;
-    margin: 30px auto;
-    padding: 20px;
+    width: 100%;
 }
 
-/* หัวข้อ */
-h2 {
-    color: #d46b9b;
+/* หัวข้อ h2 พร้อมเส้นขีดสั้นๆ ไล่สีน้ำเงิน-เขียวด้านล่าง */
+section h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #0f4c81;
     text-align: center;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
 }
 
-/* เกี่ยวกับแผนก */
+section h2::after {
+    content: "";
+    display: block;
+    width: 45px;
+    height: 3px;
+    background: linear-gradient(90deg, #0284c7, #10b981);
+    margin: 10px auto 30px;
+    border-radius: 2px;
+}
+
+/* ส่วนเกี่ยวกับแผนกวิชา (พื้นหลังขาว) */
 .about {
-    background-color: white;
-    padding: 30px;
-    margin-bottom: 30px;
-    border-radius: 15px;
+    background-color: #ffffff;
+    padding: 70px 20px;
     text-align: center;
-    box-shadow: 0 4px 12px rgba(220, 130, 170, 0.15);
 }
 
-/* หลักสูตร */
+.about p {
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 0.95rem;
+    color: #475569;
+}
+
+/* ส่วนหลักสูตรที่เปิดสอน (พื้นหลังฟ้าอ่อนอมเขียวจางๆ) */
 .courses {
-    background-color: #fff;
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 4px 12px rgba(220, 130, 170, 0.15);
+    background-color: #f0f9ff;
+    padding: 70px 20px;
+    text-align: center;
 }
 
 .courses ul {
+    list-style: none;
     display: flex;
     justify-content: center;
-    gap: 25px;
-    list-style: none;
     flex-wrap: wrap;
-    margin-top: 20px;
+    gap: 24px;
+    max-width: 800px;
+    margin: 0 auto;
 }
 
+/* การ์ดแต่ละหลักสูตร */
 .courses li {
-    background-color: #ffe3ee;
-    color: #b94f80;
-    padding: 25px 35px;
-    border-radius: 12px;
-    text-align: center;
-    min-width: 200px;
-    transition: 0.3s;
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 40px 30px;
+    width: 260px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #0369a1;
+    box-shadow: 0 10px 25px rgba(2, 132, 199, 0.08);
+    border-bottom: 4px solid #10b981;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .courses li:hover {
-    background-color: #f7b4ce;
-    color: white;
-    transform: translateY(-5px);
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(16, 185, 129, 0.15);
 }
 
-/* ส่วนท้ายเว็บไซต์ */
+/* ส่วนท้าย (Footer) สีน้ำเงินเข้มอมเขียว */
 footer {
-    background-color: #59405c;
-    color: white;
+    background-color: #0c2d48;
+    color: #e2e8f0;
     text-align: center;
-    padding: 20px;
-    margin-top: 40px;
+    padding: 35px 20px;
+    font-size: 0.9rem;
 }
 
-/* รองรับโทรศัพท์ */
-@media (max-width: 600px) {
-    header h1 {
-        font-size: 24px;
-    }
-
-    .courses ul {
-        flex-direction: column;
-    }
-
-    .courses li {
-        width: 100%;
-    }
+footer p {
+    opacity: 0.9;
 }
